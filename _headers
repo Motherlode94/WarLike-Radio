@@ -1,0 +1,7 @@
+# Radio : le code vient de ce site. Les flux audio (media-src) viennent des diffuseurs en HTTPS et des fichiers de l'utilisateur (blob:).
+# L'empreinte autorise le seul script écrit dans une page, celui de music/index.html ; tests/policy.test.mjs la recalcule.
+# 'unsafe-inline' ne concerne que les styles.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-pUIpB3GZRp/vFD0DM44yz2VbW9cJIxwBv+YD4lpcklw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer

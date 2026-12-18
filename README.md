@@ -33,3 +33,7 @@ Pour vérifier la mise à jour : parcourir les radios, enregistrer une favorite,
 ## Écoute musicale et publicités
 
 Le catalogue propose un filtre **♫ Musique uniquement** (FIP, ses déclinaisons, France Musique, Mouv') et un accès rapide à FIP. Ce filtre ne constitue pas une garantie d'absence de publicités. WarLike Radio ne possède aucune régie publicitaire intégrée dans son lecteur local et ne peut pas enlever les annonces insérées dans des flux tiers. La station WarLike ON AIR peut fonctionner sans publicités uniquement si l'équipe maîtrise son contenu et son flux.
+
+## Version et politique de sécurité
+
+Version 0.1.0 (`package.json`). Le site est servi avec la politique de `_headers` : le code vient de ce site, les flux audio des diffuseurs en HTTPS et des fichiers de l'utilisateur. Le seul script écrit dans une page (`music/index.html`) y est autorisé par son empreinte ; `npm test` la recalcule et échoue si la page a changé sans que `_headers` suive.
